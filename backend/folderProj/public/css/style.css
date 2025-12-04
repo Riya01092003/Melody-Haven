@@ -1,0 +1,150 @@
+
+.main{
+    background-color: black !important;
+}
+#top{
+    color: white;
+    margin-bottom:80px;
+}
+/* navbar.ejs */
+.navbar{
+
+    height: 4rem;
+    background-color:rgb(177, 63, 63);
+   ;
+}
+.fa-compass{
+    color: black;
+    font-size: 2.5rem;
+}
+.navbar-nav{
+    font-size: 20px;
+}
+.nav-link{
+   
+    color: #222222 !important;
+}
+.f-info-links a:hover{
+    text-decoration: underline;
+    color: #222222;
+}
+.f-info-links,.f-info-socials{
+    width: 100%;
+    display: flex;
+align-items: center;
+justify-content: center;
+}
+
+   
+.f-info-socials i{
+    font-size: 1.5rem;
+    margin-right: 1.5rem;
+
+}
+.f-info{
+    text-align: center;
+    height: 8rem;
+    background-color: #ebebeb;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: space-evenly;
+}
+
+/* cards */
+
+.card{
+    
+    border: none !important;
+    margin-bottom:2rem ;
+    text-decoration: none;
+}
+.card-img-top{
+    border-radius: 1rem !important;
+    width: 100% !important;
+    object-fit: cover !important;
+}
+.card-body{
+   
+    padding: 0 !important;
+}
+.card-text h3{
+    color: white !important;
+    font-weight:400 ;
+}
+.add-btn{
+    background-color: black !important;
+    border: none !important;
+}
+
+/* SHOW PAGE */
+.show-img{
+    height: 40vh;
+}
+.btns{
+    display: flex;
+}
+.add-btns{
+    background-color: red !important;
+}
+.show-card{
+    
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+.music {
+   
+ background-color: black;
+}
+.music h1{
+    margin-top: 270px;
+    text-align: center;
+    color: white;
+    
+    
+}
+.music h2{
+    text-align: center;
+    color: rgb(196, 216, 108);
+    margin-bottom: 100PX;
+}
+.full{
+    background-color:black;
+}
+.t-img{
+    
+    width: 100% !important;
+    object-fit:scale-up;
+
+}
+.imagef{
+    background-color:black;
+}
+.melo{
+    font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: italic;
+}
+.melo2{
+    line-height: 2.5;
+    font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: italic;
+}
+      
+.melo2{
+    color: aqua;
+    overflow: hidden;
+    white-space: nowrap;
+    width: 0;
+    animation: typing;
+    animation-duration: 5s;
+    animation-delay: 0s;
+    animation-timing-function:ease;
+    animation-fill-mode: forwards;
+    animation-iteration-count: 1;
+}
+@keyframes typing {
+    from { width: 0 }
+    to { width: 100% }
+  }

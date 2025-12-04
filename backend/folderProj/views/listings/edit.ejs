@@ -1,0 +1,66 @@
+<% layout("/layout/boilerplate") %>
+    <div class="row mt-3">
+        <div class="col-8 offset-2">
+            <h3>Edit your listing</h3>
+            <form method="POST" action="/listings/<%= listing._id %>?_method=PUT">
+                <div class="mb-2">
+                    <label for="title" class="form-label">Title</label>
+                    <input name="listing[title]" value="<%= listing.title %>" placeholder="enter title"
+                        class="form-control">
+                </div>
+
+                <div class="mb-2">
+                    <label for="description" class="form-label">Description</label>
+                    <input name="listing[description]" value="<%= listing.description %>"
+                        placeholder="enter description" class="form-control">
+                </div>
+                <div class="mb-2">
+                    <label for="image" class="form-label">image</label>
+                    <input name="listing[image]" value="<%= listing.image %>" placeholder="enter image"
+                        class="form-control">
+                </div>
+                <div class="mb-2">
+                    <label for="songImg" class="form-label">songImage</label>
+                    <input name="listing[songImg]" value="<%=listing.songImg %>" placeholder="enter songImage"
+                        class="form-control">
+                </div>
+                <div class="mb-2">
+                    <label for="anchor" class="form-label">anchor</label>
+                    <input name="listing[anchor]" value="<%= listing.anchor %>" placeholder="enter anchor"
+                        class="form-control">
+                </div>
+                
+                <div class="mb-2">
+                    <label for="Premium" class="form-label">Premium</label>
+                    <input name="listing[Premium]" value="<%= listing.Premium %>" placeholder="enter Premium"
+                        class="form-control">
+                </div>
+                <div class="row mt-3">
+                       
+                <div class="mb-2 col-md-4">
+                    <label for="film" class="form-label">film</label>
+                    <input name="listing[film]" value="<%= listing.film %>" placeholder="enter location"
+                        class="form-control">
+                </div>
+                <div class="mb-2 col-md-8">
+                    <label for="song" class="form-label">song</label>
+                    <input name="listing[song]" value="<%= listing.song %>" placeholder="enter country"
+                        class="form-control">
+                </div>
+                <div class="mb-2 col-md-8">
+                    <label for="singer" class="form-label">singer</label>
+                    <input name="listing[singer]" value="<%= listing.singer %>" placeholder="enter country"
+                        class="form-control">
+                </div>
+                <div class="mb-2 col-md-8">
+                    <label for="director" class="form-label">director</label>
+                    <input name="listing[director]" value="<%= listing.director %>" placeholder="enter country"
+                        class="form-control">
+                </div>
+            
+        </div>
+
+                <button class="btn btn-dark add-btn">edit</button>
+            </form>
+        </div>
+    </div>

@@ -1,0 +1,47 @@
+<% layout("/layout/boilerplate") %>
+
+    <div class="row mt-3">
+        <div class="col-8 offset-2">
+            <h3>Create a new list </h3>
+            <form method="POST" action="/listings">
+                <div class="mb-2">
+                    <label for="title" class="form-label">Title</label>
+                    <input name="listing[title]" placeholder="enter title" type="text" class="form-control"/>
+                </div>
+                <div class="mb-2">
+                    <label for="description" class="form-label">Description</label>
+                    <textarea name="listing[description]" class="form-control"></textarea>
+                </div>
+                <div class="mb-2">
+                    <label for="image" class="form-label">Image link</label>
+                    <input name="listing[image]" placeholder="enter image url" type="text" class="form-control"/>
+                </div>
+                <div class="mb-2">
+                    <label for="songImg" class="form-label">songImg link</label>
+                    <input name="listing[songImg]" placeholder="enter songImg url" type="text" class="form-control"/>
+                </div>
+                <div class="mb-2">
+                    <label for="anchor" class="form-label">anchor link</label>
+                    <input name="listing[anchor]" placeholder="enter anchor url" type="text" class="form-control"/>
+                </div>
+                <div class="mb-2">
+                    <label for="Premium" class="form-label">Premium</label>
+                    <input name="listing[Premium]" placeholder="Premium" type="number" class="form-control"/>
+                </div>
+                <div class="row mt-3">
+                    <div class="mb-2 col-md-4">
+                        <label for="film" class="form-label">film</label>
+                        <input name="listing[film]" placeholder="film" class="form-control"/>
+
+                    </div>
+                    <div class="mb-2 col-md-8">
+                        <label for="song" class="form-label">song</label>
+                        <input name="listing[song]" placeholder="song" class="form-control"/>
+                    </div>
+                </div>
+
+                <button class="btn btn-dark add-btn">add</button>
+
+            </form>
+        </div>
+    </div>
